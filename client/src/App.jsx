@@ -35,7 +35,7 @@ function App() {
 
   const runFlow = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/api/ask-ai", {
+      const res = await axios.post("https://mern-ai-flow-app-1w94.onrender.com/api/ask-ai", {
         prompt,
       });
 
@@ -48,7 +48,7 @@ function App() {
 
   const saveData = async () => {
     try {
-      await axios.post("http://localhost:5000/api/save", {
+      await axios.post("https://mern-ai-flow-app-1w94.onrender.com/api/save", {
         prompt,
         response: result,
       });
